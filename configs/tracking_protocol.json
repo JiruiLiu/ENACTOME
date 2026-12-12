@@ -1,0 +1,49 @@
+{
+  "trajectory": {
+    "height": 120,
+    "width": 240,
+    "duration_sec": 10,
+    "visual_fps": 40,
+    "control_fps": 20,
+    "dot_radius_px": 10,
+    "dot_value": 0.6,
+    "background_value": 0,
+    "motion_margin_y_px": 0,
+    "motion_margin_x_px": 0,
+    "dot_initial_speed_px_s": 80,
+    "dot_min_speed_px_s": 60,
+    "dot_max_speed_px_s": 100,
+    "dot_accel_std_px_s2": 38,
+    "velocity_retention": 0.94,
+    "cursor_step_px": 6,
+    "expert_deadzone_px": 3,
+    "speed_profile_mode": "random_acceleration",
+    "target_mode": "pursuit"
+  },
+  "background_rate_hz": 1000,
+  "splits": {
+    "train": "32000:32320,32336:32720,33000:33704",
+    "validation": "32320:32336",
+    "test": "611062000:611062064"
+  },
+  "controller": {
+    "neurons": 2052,
+    "components": 256,
+    "hidden_populations": 256,
+    "neurons_per_population": 4,
+    "memory_taus_ms": [
+      20,
+      60,
+      180,
+      540
+    ],
+    "dt_ms": 1,
+    "control_ms": 50,
+    "training_steps": 6000,
+    "batch_size": 64,
+    "window_decisions": 40,
+    "learning_rate": 0.001,
+    "velocity_loss_weight": 0.05,
+    "seed": 6110702
+  }
+}

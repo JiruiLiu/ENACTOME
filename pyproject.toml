@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enactome"
+version = "1.0.0"
+description = "Connectome-constrained GLIF3 simulation, learning and paper figures"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["jax[cuda13]==0.10.2", "numpy>=2.0", "scipy>=1.14", "h5py>=3.10", "pandas>=2.2", "msgpack>=1.0"]
+
+[project.optional-dependencies]
+figures = ["matplotlib==3.10.9", "pillow>=10"]
+experiments = ["matplotlib==3.10.9", "pillow>=10", "imageio>=2.34", "imageio-ffmpeg>=0.5", "scikit-image>=0.22", "tqdm>=4.66", "optax>=0.2"]
+reference = ["bmtk>=1.1", "psutil>=5.9"]
+
+[project.scripts]
+enactome-simulate = "enactome.run:main"
+enactome-allen-v1 = "enactome.studies.allen_v1.run:main"
+enactome-allen-v1-media = "enactome.studies.allen_v1.media_to_v1:main"
+enactome-figures = "enactome.figures.build:main"
+enactome-orientation = "enactome.studies.allen_v1.orientation.launch:main"
+enactome-cartpole = "enactome.experiments.cartpole.run:main"
+enactome-tracking = "enactome.studies.allen_v1.tracking.launch:main"
+enactome-audits = "enactome.studies.allen_v1.audits.launch:main"
+
+[tool.setuptools]
+packages = ["enactome", "enactome.experiments", "enactome.experiments.cartpole", "enactome.figures", "enactome.studies", "enactome.studies.allen_v1", "enactome.studies.allen_v1.audits", "enactome.studies.allen_v1.orientation", "enactome.studies.allen_v1.tracking"]
+
+[tool.setuptools.package-dir]
+enactome = "src"

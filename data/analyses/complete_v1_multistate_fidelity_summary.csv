@@ -1,0 +1,4 @@
+regime,nest_network_spikes,enactome_network_spikes,network_spike_count_relative_error,nest_mean_rate_hz,enactome_mean_rate_hz,sample_neuron_count_correlation,population_10ms_histogram_correlation,event_overflow,event_max,event_capacity,jaccard_20ms,matched_spikes_20ms,jaccard_50ms,matched_spikes_50ms,jaccard_200ms,matched_spikes_200ms
+sparse_lgn_only,5153,5153,0.0,0.11157350470284595,0.11157350470284595,0.9999999999999998,0.9999999999999998,0,272.0,2048.0,1.0,1,1.0,25,1.0,341
+sparse_lgn_bkg,6945,6945,0.0,0.1503741490706899,0.1503741490706899,1.0,1.0,0,341.0,2048.0,1.0,1,1.0,29,1.0,448
+elevated_lgn_bkg,53111,53110,1.8828491272994294e-05,1.1499670887391522,1.1499454365938577,1.0,0.9999970414805126,0,2763.0,4096.0,1.0,6,1.0,156,0.9978626769970612,3735

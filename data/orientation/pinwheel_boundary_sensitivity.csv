@@ -1,0 +1,55 @@
+condition,label,smooth_sigma,region,pinwheel_count,positive_pinwheels,negative_pinwheels,cortical_radius_um,interior_margin_um
+initial,Initial,1.0,Full interpolation rectangle,361,181,180,449.1652693292349,0.0
+initial,Initial,1.0,Cortical support,340,170,170,449.1652693292349,0.0
+initial,Initial,1.0,50-um interior,272,135,137,449.1652693292349,50.0
+initial,Initial,2.0,Full interpolation rectangle,117,58,59,449.1652693292349,0.0
+initial,Initial,2.0,Cortical support,105,52,53,449.1652693292349,0.0
+initial,Initial,2.0,50-um interior,84,43,41,449.1652693292349,50.0
+initial,Initial,3.0,Full interpolation rectangle,49,24,25,449.1652693292349,0.0
+initial,Initial,3.0,Cortical support,44,22,22,449.1652693292349,0.0
+initial,Initial,3.0,50-um interior,36,19,17,449.1652693292349,50.0
+initial,Initial,4.0,Full interpolation rectangle,26,13,13,449.1652693292349,0.0
+initial,Initial,4.0,Cortical support,24,12,12,449.1652693292349,0.0
+initial,Initial,4.0,50-um interior,20,10,10,449.1652693292349,50.0
+initial,Initial,5.0,Full interpolation rectangle,13,7,6,449.1652693292349,0.0
+initial,Initial,5.0,Cortical support,12,6,6,449.1652693292349,0.0
+initial,Initial,5.0,50-um interior,10,5,5,449.1652693292349,50.0
+initial,Initial,6.0,Full interpolation rectangle,13,7,6,449.1652693292349,0.0
+initial,Initial,6.0,Cortical support,10,5,5,449.1652693292349,0.0
+initial,Initial,6.0,50-um interior,9,4,5,449.1652693292349,50.0
+trained,Trained,1.0,Full interpolation rectangle,17,9,8,449.1652693292349,0.0
+trained,Trained,1.0,Cortical support,17,9,8,449.1652693292349,0.0
+trained,Trained,1.0,50-um interior,17,9,8,449.1652693292349,50.0
+trained,Trained,2.0,Full interpolation rectangle,9,5,4,449.1652693292349,0.0
+trained,Trained,2.0,Cortical support,9,5,4,449.1652693292349,0.0
+trained,Trained,2.0,50-um interior,8,4,4,449.1652693292349,50.0
+trained,Trained,3.0,Full interpolation rectangle,10,5,5,449.1652693292349,0.0
+trained,Trained,3.0,Cortical support,9,5,4,449.1652693292349,0.0
+trained,Trained,3.0,50-um interior,8,4,4,449.1652693292349,50.0
+trained,Trained,4.0,Full interpolation rectangle,10,5,5,449.1652693292349,0.0
+trained,Trained,4.0,Cortical support,9,5,4,449.1652693292349,0.0
+trained,Trained,4.0,50-um interior,8,4,4,449.1652693292349,50.0
+trained,Trained,5.0,Full interpolation rectangle,8,4,4,449.1652693292349,0.0
+trained,Trained,5.0,Cortical support,7,4,3,449.1652693292349,0.0
+trained,Trained,5.0,50-um interior,6,3,3,449.1652693292349,50.0
+trained,Trained,6.0,Full interpolation rectangle,8,4,4,449.1652693292349,0.0
+trained,Trained,6.0,Cortical support,8,4,4,449.1652693292349,0.0
+trained,Trained,6.0,50-um interior,6,3,3,449.1652693292349,50.0
+finetuned,Fine-tuned,1.0,Full interpolation rectangle,21,9,12,449.1652693292349,0.0
+finetuned,Fine-tuned,1.0,Cortical support,21,9,12,449.1652693292349,0.0
+finetuned,Fine-tuned,1.0,50-um interior,20,9,11,449.1652693292349,50.0
+finetuned,Fine-tuned,2.0,Full interpolation rectangle,19,8,11,449.1652693292349,0.0
+finetuned,Fine-tuned,2.0,Cortical support,19,8,11,449.1652693292349,0.0
+finetuned,Fine-tuned,2.0,50-um interior,18,8,10,449.1652693292349,50.0
+finetuned,Fine-tuned,3.0,Full interpolation rectangle,17,7,10,449.1652693292349,0.0
+finetuned,Fine-tuned,3.0,Cortical support,17,7,10,449.1652693292349,0.0
+finetuned,Fine-tuned,3.0,50-um interior,17,7,10,449.1652693292349,50.0
+finetuned,Fine-tuned,4.0,Full interpolation rectangle,15,6,9,449.1652693292349,0.0
+finetuned,Fine-tuned,4.0,Cortical support,15,6,9,449.1652693292349,0.0
+finetuned,Fine-tuned,4.0,50-um interior,15,6,9,449.1652693292349,50.0
+finetuned,Fine-tuned,5.0,Full interpolation rectangle,15,6,9,449.1652693292349,0.0
+finetuned,Fine-tuned,5.0,Cortical support,15,6,9,449.1652693292349,0.0
+finetuned,Fine-tuned,5.0,50-um interior,15,6,9,449.1652693292349,50.0
+finetuned,Fine-tuned,6.0,Full interpolation rectangle,13,5,8,449.1652693292349,0.0
+finetuned,Fine-tuned,6.0,Cortical support,13,5,8,449.1652693292349,0.0
+finetuned,Fine-tuned,6.0,50-um interior,13,5,8,449.1652693292349,50.0

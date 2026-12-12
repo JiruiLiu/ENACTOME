@@ -1,0 +1,125 @@
+{
+  "candidate_wiring": {
+    "recurrent": {
+      "added_edges": 2359296,
+      "fan_in_e": 18,
+      "fan_in_i": 18,
+      "local_exc_radius_um": 220.0,
+      "local_inh_radius_um": 500.0,
+      "local_exc_sigma_um": 85.0,
+      "local_inh_sigma_um": 230.0,
+      "inh_annulus_inner_um": 110.0,
+      "inh_annulus_outer_um": 520.0,
+      "inh_annulus_fraction": 0.86,
+      "inh_annulus_query_k": 3072,
+      "angular_sectors": 0,
+      "radial_bins_e": 0,
+      "radial_bins_i": 0,
+      "spatial_quota_mode": "balance",
+      "init_scale": 0.016,
+      "weight_init_mode": "signed_mexican_hat_wiring",
+      "input_budget_fraction": 0.13,
+      "delay_mode": "layer_receptor_distance",
+      "use_existing_delays": false,
+      "allen_prior": {
+        "mode": "layer_receptor_distance",
+        "power": 0.75,
+        "distance_power_e": 1.0,
+        "distance_power_i": 0.9,
+        "distance_bin_um": 25.0,
+        "num_distance_bins": 21,
+        "min_samples": 128,
+        "pseudocount": 1.0,
+        "layer_names": [
+          "l1",
+          "l23",
+          "l4",
+          "l5",
+          "l6"
+        ]
+      },
+      "duplicate_policy": "source_target",
+      "groups": {
+        "excitatory": {
+          "fan_in": 18,
+          "radius_um": 220.0,
+          "sigma_um": 85.0,
+          "candidate_sources": 54679,
+          "angular_sectors": 0,
+          "radial_bins": 0,
+          "spatial_quota_mode": "balance",
+          "added_edges": 1179648,
+          "query_k": 288,
+          "target_chunk_size": 512,
+          "candidates_before_existing_filter": 18819689,
+          "candidates_after_pair_filter": 17426029,
+          "candidates_after_existing_filter": 17426029,
+          "selected_annulus_edges": 0,
+          "selected_annulus_fraction": 0.0,
+          "unique_sources": 54679,
+          "unique_targets": 65536,
+          "delay_counts": {
+            "1": 195028,
+            "2": 823225,
+            "3": 103530,
+            "4": 57865
+          },
+          "mean_distance_um": 26.475521087646484,
+          "weighted_mean_distance_um": 26.34800027997081
+        },
+        "inhibitory": {
+          "fan_in": 18,
+          "radius_um": 500.0,
+          "sigma_um": 230.0,
+          "candidate_sources": 10857,
+          "angular_sectors": 0,
+          "radial_bins": 0,
+          "spatial_quota_mode": "balance",
+          "added_edges": 1179648,
+          "annulus_inner_um": 110.0,
+          "annulus_outer_um": 520.0,
+          "annulus_fraction": 0.86,
+          "annulus_query_k": 3072,
+          "query_k": 3072,
+          "target_chunk_size": 512,
+          "candidates_before_existing_filter": 201315735,
+          "candidates_after_pair_filter": 197239243,
+          "candidates_after_existing_filter": 197239243,
+          "selected_annulus_edges": 1099351,
+          "selected_annulus_fraction": 0.931931389702691,
+          "unique_sources": 10857,
+          "unique_targets": 65536,
+          "delay_counts": {
+            "1": 618203,
+            "2": 420516,
+            "4": 140929
+          },
+          "mean_distance_um": 150.4701385498047,
+          "weighted_mean_distance_um": 146.13998573068608
+        }
+      },
+      "unique_sources": 65536,
+      "unique_targets": 65536,
+      "mean_distance_um": 88.47282409667969,
+      "weighted_mean_distance_um": 35.5173057836173,
+      "added_e_source_edges": 1179648,
+      "added_i_source_edges": 1179648,
+      "added_receptor_counts": {
+        "0": 984222,
+        "1": 984222,
+        "2": 195426,
+        "3": 195426
+      },
+      "added_delay_counts": {
+        "1": 813231,
+        "2": 1243741,
+        "3": 103530,
+        "4": 198794
+      }
+    },
+    "virtual": {
+      "added_edges": 0,
+      "reason": "candidate virtual disabled"
+    }
+  }
+}

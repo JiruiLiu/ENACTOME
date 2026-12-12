@@ -1,0 +1,7 @@
+condition,label,source_class,source_label,edges,absolute_weight,fraction_total_recurrent_abs_weight,fraction_candidate_abs_weight
+initial,Initial,excitatory,Local excitatory,1179648,8065372.68177947,0.10610012629876137,0.9222549440634742
+initial,Initial,inhibitory,Broad inhibitory,1179648,679901.8582986472,0.008944121478628712,0.07774505593652568
+trained,Trained,excitatory,Local excitatory,1179648,69488418.7410981,0.5031713604042116,0.9112578694035665
+trained,Trained,inhibitory,Broad inhibitory,1179648,6767074.982735997,0.04900094701689812,0.08874213059643343
+finetuned,Fine-tuned,excitatory,Local excitatory,1179648,53733822.51652436,0.47739380383981317,0.8888959330690323
+finetuned,Fine-tuned,inhibitory,Broad inhibitory,1179648,6716248.765724779,0.059669969409263494,0.11110406693096773

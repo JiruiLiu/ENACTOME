@@ -1,0 +1,71 @@
+{
+  "enactome": {
+    "simulated_population": "v1",
+    "virtual_populations": [
+      "lgn",
+      "bkg"
+    ],
+    "background_populations": [
+      "bkg"
+    ]
+  },
+  "manifest": {
+    "$ALLEN_ROOT": "${configdir}/../Allen_V1_param",
+    "$ENACTOME_OUTPUTS": "${configdir}/../outputs",
+    "$EXPERIMENT_DATA": "$ENACTOME_OUTPUTS/inputs/allen_v1",
+    "$BASE_DIR": "$ALLEN_ROOT",
+    "$NETWORK_DIR": "$ALLEN_ROOT/network",
+    "$COMPONENTS_DIR": "$ALLEN_ROOT/components",
+    "$OUTPUT_DIR": "$ENACTOME_OUTPUTS"
+  },
+  "components": {
+    "filter_models_dir": "$COMPONENTS_DIR/filter_models",
+    "point_neuron_models_dir": "$COMPONENTS_DIR/cell_models/nest_models/",
+    "synaptic_models_dir": "$COMPONENTS_DIR/synaptic_models"
+  },
+  "networks": {
+    "nodes": [
+      {
+        "nodes_file": "$NETWORK_DIR/lgn_nodes.h5",
+        "node_types_file": "$NETWORK_DIR/lgn_node_types.csv"
+      },
+      {
+        "nodes_file": "$NETWORK_DIR/v1_nodes.h5",
+        "node_types_file": "$NETWORK_DIR/v1_node_types.csv"
+      },
+      {
+        "nodes_file": "$NETWORK_DIR/bkg_nodes.h5",
+        "node_types_file": "$NETWORK_DIR/bkg_node_types.csv"
+      }
+    ],
+    "edges": [
+      {
+        "edges_file": "$NETWORK_DIR/lgn_v1_edges.h5",
+        "edge_types_file": "$NETWORK_DIR/lgn_v1_edge_types.csv"
+      },
+      {
+        "edges_file": "$NETWORK_DIR/v1_v1_edges.h5",
+        "edge_types_file": "$NETWORK_DIR/v1_v1_edge_types.csv"
+      },
+      {
+        "edges_file": "$NETWORK_DIR/bkg_v1_edges.h5",
+        "edge_types_file": "$NETWORK_DIR/bkg_v1_edge_types.csv"
+      }
+    ],
+    "gap_juncs": []
+  },
+  "target_simulator": "NEST",
+  "run": {
+    "tstart": 0,
+    "tstop": 200,
+    "dt": 0.1
+  },
+  "output": {
+    "log_file": "log.txt",
+    "output_dir": "$OUTPUT_DIR",
+    "spikes_file": "spikes.h5",
+    "quiet_simulator": true
+  },
+  "reports": {},
+  "inputs": {}
+}

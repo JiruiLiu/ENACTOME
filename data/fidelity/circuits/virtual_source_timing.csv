@@ -1,0 +1,12 @@
+node_id,precise_times,requested_time_ms,expected_delivery_time_ms,observed_delivery_time_ms,absolute_error_ms
+-3,False,12.35,12.4,12.4,0.0
+-3,False,22.78,22.8,22.8,0.0
+-3,False,35.12,35.2,35.2,0.0
+-2,True,15.5,15.5,15.5,0.0
+-2,True,25.3,25.3,25.3,0.0
+-2,True,40.2,40.2,40.2,0.0
+-2,True,60.8,60.800000000000004,60.800000000000004,0.0
+-1,True,10.0,10.0,10.0,0.0
+-1,True,20.0,20.0,20.0,0.0
+-1,True,30.0,30.0,30.0,0.0
+-1,True,50.0,50.0,50.0,0.0

@@ -1,0 +1,55 @@
+{
+  "num_cell_types": 111,
+  "numeric_protocol": {
+    "resolution_ms": 0.1,
+    "enactome_state_dtype": "float64",
+    "nest_state_dtype": "native double precision",
+    "interpretation": "ENACTOME was evaluated in float64 against NEST at its native double precision."
+  },
+  "fi_protocol": {
+    "currents_pA": [
+      0,
+      1000,
+      20
+    ],
+    "duration_ms": 1000,
+    "stimulus_ms": [
+      200,
+      800
+    ],
+    "dt_ms": 0.1
+  },
+  "four_receptor_protocol": {
+    "duration_ms": 500.0,
+    "dt_ms": 0.1,
+    "rates_hz": [
+      15,
+      10,
+      20,
+      15
+    ],
+    "weights_pA": [
+      700,
+      750,
+      1000,
+      600
+    ],
+    "event_seed_base": 20260801
+  },
+  "fi_mae_hz_median": 0.0,
+  "fi_mae_hz_p95": 0.06535947712418333,
+  "fi_mae_hz_max": 0.09803921568627506,
+  "fi_normalized_area_error_p95": 0.0007861746888804767,
+  "fi_exact_spike_count_fraction_median": 1.0,
+  "fi_exact_spike_count_fraction_all_points": 0.9920508744038157,
+  "fi_cells_exact_at_all_currents": 80,
+  "fi_cells_with_any_spike_count_difference": 31,
+  "fi_max_spike_count_difference_at_one_current": 1,
+  "fi_total_absolute_spike_count_difference_all_points": 45,
+  "rheobase_abs_difference_pA_median": 0.0,
+  "voltage_rmse_mV_median": 1.4133892344645854e-14,
+  "voltage_rmse_mV_max": 1.9650307791120648e-13,
+  "voltage_correlation_median": 1.0,
+  "spike_coincidence_f1_median": 1.0,
+  "spike_count_exact_fraction": 1.0
+}

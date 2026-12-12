@@ -1,0 +1,55 @@
+{
+  "schema": "enactome_active_event_sparse_gradient_contract_v1",
+  "platform": "ENACTOME",
+  "external_comparators": {
+    "External Chen implementation": "not part of this derivative contract; Chen is an external comparator and is not ENACTOME or work by the ENACTOME authors"
+  },
+  "forward_contract": {
+    "spike_events": "hard emitted events",
+    "topology": "fixed CSR row pointers and target columns",
+    "event_capacity": "fixed and audited for overflow"
+  },
+  "differentiable_quantities": [
+    "CSR synaptic weight values reached by emitted events",
+    "values of emitted active source events",
+    "recurrent and virtual synaptic weight values through the declared surrogate-gradient BPTT rule"
+  ],
+  "excluded_quantities": {
+    "silent_source_event_values": "A silent source has no emitted sparse event and therefore no represented event-value cotangent; its sparse event-value gradient is defined as zero/absent.",
+    "event_indices_and_timestamps": "discrete and non-differentiable",
+    "csr_topology": "fixed during differentiation",
+    "hard_threshold_derivative": "not claimed; threshold crossings use the explicitly declared surrogate derivative"
+  },
+  "regression": {
+    "backend": "gpu",
+    "devices": [
+      "cuda:0"
+    ],
+    "physical_gpu": 6,
+    "seeds": [
+      5,
+      17,
+      31,
+      43,
+      59,
+      71
+    ],
+    "recurrent_windows_ms": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      16
+    ],
+    "event_csr_weight_relative_l2_max": 1.5880187972465594e-07,
+    "active_event_value_relative_l2_max": 0.000549827770193704,
+    "active_event_value_cosine_min": 0.9999998648020356,
+    "inactive_sparse_gradient_l2_max": 0.0,
+    "inactive_dense_counterfactual_gradient_l2_max": 5.912470817565918,
+    "recurrent_weight_relative_l2_max": 0.038892607080218126,
+    "recurrent_weight_cosine_min": 0.9994346825153597,
+    "all_gradients_finite": true
+  },
+  "evidentiary_boundary": "The regression validates the stated active-event, topology-fixed sparse derivative contract. It explicitly does not validate universal presynaptic gradients for silent sources, derivatives of discrete topology/timing, or the mathematical derivative of the hard threshold map."
+}

@@ -1,0 +1,36 @@
+{
+  "manifest": {
+    "$ALLEN_ROOT": "${configdir}/../Allen_V1_param",
+    "$ENACTOME_OUTPUTS": "${configdir}/../outputs",
+    "$EXPERIMENT_DATA": "$ENACTOME_OUTPUTS/inputs/allen_v1",
+    "$OUTPUT_DIR": "$ENACTOME_OUTPUTS/lgn"
+  },
+  "run": {
+    "tstart": 0,
+    "tstop": 1000,
+    "dt": 0.25
+  },
+  "inputs": {
+    "LGN_spikes": {
+      "input_type": "movie",
+      "module": "grating",
+      "row_size": 120,
+      "col_size": 240,
+      "gray_screen_dur": 0.5,
+      "cpd": 0.04,
+      "temporal_f": 4,
+      "contrast": 0.8,
+      "theta": 45,
+      "phase": 0,
+      "frame_rate": 1000,
+      "evaluation_options": {
+        "separable": true
+      }
+    }
+  },
+  "output": {
+    "output_dir": "$OUTPUT_DIR",
+    "spikes_file": "spikes.h5",
+    "spikes_file_h5": "spikes.h5"
+  }
+}

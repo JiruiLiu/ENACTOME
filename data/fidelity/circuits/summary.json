@@ -1,0 +1,68 @@
+{
+  "l23e_fluorescence": {
+    "active_l23e_neurons": 172,
+    "active_neuron_correlation_median": 1.0,
+    "active_neuron_correlation_minimum": 0.9999873382121156,
+    "dt_ms": 0.1,
+    "duration_ms": 200.0,
+    "enactome_l23e_events": 188,
+    "enactome_state_dtype": "float32",
+    "filter": {
+      "form": "dual-exponential calcium-like kernel",
+      "tau_decay_s": 1.5,
+      "tau_rise_s": 0.1
+    },
+    "maximum_active_neuron_rmse": 0.000727253607594753,
+    "nest_l23e_events": 188,
+    "nest_state_dtype": "native double precision",
+    "population_mean_correlation": 0.9999999996524518,
+    "sampled_l23e_neurons": 3977,
+    "source": "elevated-LGN-plus-background complete-V1 matched replay"
+  },
+  "lgn": {
+    "active_nodes_enactome": 17139,
+    "active_nodes_reference": 17139,
+    "cache_hit": true,
+    "enactome_events": 125012,
+    "event_grid_ms": 0.25,
+    "event_jaccard": 1.0,
+    "exact_event_matches": 125012,
+    "maximum_node_count_difference": 0,
+    "per_node_count_correlation": 1.0,
+    "random_seed": 42,
+    "reference": "independently generated BMTK FilterNet events from the matched movie and seed",
+    "reference_events": 125012,
+    "spike_workers": 4
+  },
+  "numeric_protocol": {
+    "enactome_state_dtype": "float64",
+    "nest_state_dtype": "native double precision",
+    "resolution_ms": 0.1,
+    "scope": "Cellular and controlled-circuit GLIF state comparisons; fluorescence uses the float32 complete-V1 replay; LGN event generation has its own 0.25-ms event grid"
+  },
+  "schema": "circuit_fidelity",
+  "synthetic_recurrent_network": {
+    "dt_ms": 0.1,
+    "duration_ms": 200.0,
+    "enactome_spikes": 38,
+    "enactome_state_dtype": "float64",
+    "nest_spikes": 38,
+    "nest_state_dtype": "native double precision",
+    "neurons": 10,
+    "neurons_with_exact_event_steps": 10,
+    "neurons_with_exact_spike_counts": 10,
+    "recurrent_synapses": 111,
+    "voltage_correlation_median": 0.9999999999999999,
+    "voltage_correlation_minimum": 0.9999999999999989,
+    "voltage_rmse_uV_maximum": 9.400805315440995e-11,
+    "voltage_rmse_uV_median": 3.163705539444893e-11
+  },
+  "virtual_source": {
+    "all_delivery_steps_exact": true,
+    "dt_ms": 0.1,
+    "expected_events": 11,
+    "maximum_absolute_error_ms": 0.0,
+    "nodes": 3,
+    "observed_events": 11
+  }
+}
